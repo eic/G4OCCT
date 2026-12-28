@@ -86,7 +86,7 @@ jobs:
 
       - name: Set up Spack
         if: steps.cache.outputs.hit != 'true'
-        uses: spack/setup-spack@v3
+        uses: spack/setup-spack@v4
         with:
           spack_ref: releases/v1.1
           buildcache: false
